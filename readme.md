@@ -58,6 +58,7 @@ Desempenho registrado especificamente para a **classe fraude (`Class = 1`)**:
 ```python
 # Ajuste de limiar para priorizar a captura de fraudes (maior Recall)
 y_pred_xgb = (y_probs_xgb >= 0.30).astype(int)
+```
 
 🧠 Importância de Variáveis & Interpretabilidade (SHAP)
 
