@@ -80,30 +80,26 @@ y_pred_xgb = (y_probs_xgb >= 0.30).astype(int)
 
 🚀 Como Executar o Projeto
 1. Pré-requisitos
-
+```
     Python 3.10 ou superior instalado.
 
     Conexão com a internet (o dataset é carregado diretamente via URL oficial do TensorFlow Datasets).
-
+```
 2. Passo a Passo
-
     Clone o repositório:
-    Bash
-
-    git clone [https://github.com/angelogoncalves12/credit-card-fraud-detection-ml.git](https://github.com/angelogoncalves12/credit-card-fraud-detection-ml.git)
-    cd credit-card-fraud-detection-ml
-
-    Instale as dependências:
-    Bash
-
+```
+    git clone https://github.com/angelogoncalves12/card-fraud-detection-ml.git
+    cd card-fraud-detection-ml
+```
+ Instale as dependências:
+    
+```
     pip install pandas numpy matplotlib scikit-learn xgboost shap
-
-    Execute o script de treinamento e avaliação:
-    Bash
-
-    python fraud_detection.py
-    # (substitua pelo nome do seu arquivo .py, caso seja diferente)
-
+```
+ Execute o script de treinamento e avaliação:
+```
+    fraud_detection.py
+```
 🔮 Próximos Passos
 
     [ ] Registrar as métricas completas da Random Forest na tabela comparativa.
